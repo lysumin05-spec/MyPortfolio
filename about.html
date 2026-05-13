@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Dalis</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+    <style>
+        body {
+    background: linear-gradient(to right, #fff7f9, #e38aad);
+    font-family: 'Pixelify Sans', system-ui;
+        }
+
+@keyframes float {
+    0% { transform: rotate(0deg); }
+    25% { transform: rotate(15deg); }
+    50% { transform: rotate(-15deg); }
+    75% { transform: rotate(8deg); }
+    100% { transform: rotate(0deg); }
+}
+
+@keyframes float1 {
+    0% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-10px) rotate(3deg); }
+    100% { transform: translateY(0px) rotate(0deg); }
+}
+
+@keyframes float2 {
+    0% { transform: rotate(-2deg); }
+    50% { transform: rotate(2deg); }
+    100% { transform: rotate(-2deg); }
+}
+    </style>
+</head>
+
+<div class="rectangle"></div>
+
+<style>
+.rectangle {
+    width: 99.3%;
+    height: 60.4px;
+
+    background: #e38bae;
+
+    border: 4px solid #72193c; 
+
+    border-radius: 36px;    
+    
+    position: relative;
+}
+</style>
+
+<a href="index.html">
+<h1 class="index">index</h1>
+
+<style>
+.index {
+    font-size: 35px;
+    font-family:'Pixelify Sans';
+    color: #f2f1eb;
+    position: absolute;
+    left: 85%; 
+    top:85%;
+    transition: transform 0.3s ease;
+}
+
+.index:hover {
+    transform: scale(1.2);
+}
+</style>
+</a>
+
+<div class="navbar">
+    <a href="about.html" class="active">About</a>
+    <a href="education.html">Education</a>
+    <a href="experience.html">Experience</a>
+    <a href="CV.html">CV</a>
+</div>
+
+<style>
+.navbar {
+    display: flex;
+    position: absolute;
+    top: 2%;
+    gap: 30%;
+    padding: 0.5%;
+    transform: translateX(50%);
+}
+
+.navbar a {
+    color: #72193c;
+    text-decoration: none;
+    font-size: 35px;
+    transition: 0.3s;
+}
+
+.active {
+    color: whitesmoke;
+}
+
+.navbar a:hover {
+    transform: translateY(-3px);
+}
+</style>
+
+<img class="photo" src="https://drive.google.com/thumbnail?id=1-FKRYc5PZ07nWzgTWyUkhEFvACW9DL7q">
+<style>
+.photo {
+    width: 265px;
+    max-width: 308px;
+    position: absolute;
+    left: 65%; 
+    top: 15%;
+    animation: float 10s ease-in-out infinite;
+}
+</style>
+
+<img class="straws" src="https://drive.google.com/thumbnail?id=1ndwnbStmSpJQNWJCVRTeYQXaCuHuMVoh">
+<style>
+.straws {
+    width: 262px;
+    max-width: 157px;
+    position: absolute;
+    left: 75%; 
+    top: 37%;
+    animation: float1 2s ease-in-out infinite;
+}
+</style>
+
+<h1 class="hp">
+    Horm Pichdalis
+</h1>
+
+<style>
+.hp {
+    font-size: 30px;
+    color:black;
+    position: absolute;
+    top:10%;
+    left:2.5%;
+}
+</style>    
+
+<h1 class="about1">
+    <li>DOB: 19TH Janunary 2007 (19 year old)</li>
+    <li>first year IR student at IISPP</li>
+</h1>
+
+<style>
+.about1 {
+    font-size: 25px;
+    color: #72193c;
+    position: absolute;
+    top:15%;
+    left:5%;
+}
+</style>
+
+<h1 class="interest">
+    Interests
+</h1>
+
+<style>
+.interest {
+    font-size: 30px;
+    color:black;
+    position: absolute;
+    top:23%;
+    left:2.5%;
+}
+</style>
+
+<h1 class="interests">
+    <li>Coding/Web developing</li>
+    <li>Politics</li>
+    <li>Debates</li>
+    <li>Public speaking</li>
+    <li>Reading</li>
+</h1>
+
+<style>
+.interests {
+    font-size: 25px;
+    color: #72193c;
+    position: absolute;
+    top:28%;
+    left:5%;
+}
+</style>
+
+<h1 class="strength">
+    Strengths
+</h1>
+
+<style>
+.strength {
+    font-size: 30px;
+    color: black;
+    position: absolute;
+    top:46%;
+    left:2.5%;
+}
+</style>
+
+<h1 class="strengths">
+    <li>Political Analysis</li>
+    <li>Research</li>
+    <li>Critical Thinking</li>
+    <li>Debate & Argumentation</li>
+    <li>Presentation Skills</li>
+</h1>
+
+<style>
+    .strengths {
+    font-size: 25px;
+    color: #72193c;
+    position: absolute;
+    top:51%;
+    left:5%;
+}
+</style>
+
+<h1 class="skill">
+    Techical Skills
+</h1>
+
+<style>
+.skill {
+    font-size: 30px;
+    color: black;
+    position: absolute;
+    top:69%;
+    left:2.5%;
+}
+</style>
+
+<h1 class="skills">
+    <li>HTML/CSS</li>
+    <li>JavaScript</li>
+    <li>Web Development</li>
+    <li>Word/Powerpoint/Excel</li>
+</h1>
+
+<style>
+    .skills {
+    font-size: 25px;
+    color: #72193c;
+    position: absolute;
+    top:74%;
+    left:5%;
+}
+</style>
+
+<h1 class="goal">
+    Goals
+</h1>
+
+<style>
+.goal {
+    font-size: 30px;
+    color: black;
+    position: absolute;
+    top:50%;
+    left:50%;
+}
+</style>
+
+<h1 class="goals">
+    <li>To build skills in research and critical analysis</li>
+    <li>To pursue a career in international relations/economics/media/design/etc.</li>
+    <li>To gain experience in creative and collaborative projects</li>
+    <li>To combine creativity with analytical thinking</li>
+
+</h1>
+
+<style>
+    .goals {
+    font-size: 25px;
+    color: #72193c;
+    position: absolute;
+    top:55%;
+    left:52.5%;
+}
+</style>

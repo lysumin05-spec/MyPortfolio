@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Dalis</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+    <style>
+        body {
+    background: linear-gradient(to right, #fff7f9, #e38aad);
+    font-family: 'Pixelify Sans', system-ui;
+        }
+
+@keyframes float {
+    0% { transform: rotate(0deg); }
+    25% { transform: rotate(15deg); }
+    50% { transform: rotate(-15deg); }
+    75% { transform: rotate(8deg); }
+    100% { transform: rotate(0deg); }
+}
+
+@keyframes float1 {
+    0% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-10px) rotate(3deg); }
+    100% { transform: translateY(0px) rotate(0deg); }
+}
+
+@keyframes float2 {
+    0% { transform: rotate(-2deg); }
+    50% { transform: rotate(2deg); }
+    100% { transform: rotate(-2deg); }
+}
+    </style>
+</head>
+
+<div class="rectangle"></div>
+
+<style>
+.rectangle {
+    width: 99.3%;
+    height: 60.4px;
+
+    background: #e38bae;
+
+    border: 4px solid #72193c; 
+
+    border-radius: 36px;    
+    
+    position: relative;
+}
+</style>
+
+<a href="index.html">
+<h1 class="index">home</h1>
+
+<style>
+.index {
+    font-size: 35px;
+    font-family:'Pixelify Sans';
+    color: #f2f1eb;
+    position: absolute;
+    left: 85%; 
+    top:85%;
+    transition: transform 0.3s ease;
+}
+
+.index:hover {
+    transform: scale(1.2);
+}
+</style>
+</a>
+
+<div class="navbar">
+    <a href="about.html">About</a>
+    <a href="education.html">Education</a>
+    <a href="experience.html">Experience</a>
+    <a href="CV.html">CV</a>
+</div>
+
+<style>
+.navbar {
+    display: flex;
+    position: absolute;
+    top: 2%;
+    gap: 30%;
+    padding: 0.5%;
+    transform: translateX(50%);
+}
+
+.navbar a {
+    color: #72193c;
+    text-decoration: none;
+
+    font-size: 35px;
+
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    transform: translateY(-3px);
+}
+</style>
+
+<a class="cv" href="" target="_blank">
+    click here to see the CV!
+</a>
+
+<style>
+.cv {
+    font-size: 65px;
+    color: #f2f1eb;
+    -webkit-text-stroke: 2px #72193c;
+    text-align: center;
+    position: absolute;
+    top: 40%;
+    left:25%;
+    transition: 0.3s;
+}
+
+.cv:hover {
+    transform: scale(1.05);
+}
+</style>
+
+<img class="arrow" src="https://drive.google.com/thumbnail?id=1dL1chPeimt8RRR_Qi3w8IdYXxGjb6dBj&sz=w0">
+<style>
+.arrow {
+    width: 125px;
+    max-width: 95px;
+    position: absolute;
+    left: 70%; 
+    top: 45%;
+    animation: float 1s ease-in-out infinite;
+}
+</style>
+
+
+<img class="milk" src="https://drive.google.com/thumbnail?id=19kvMZ-mq98B-XDWbjkHFkvmTdl7Eo74I">
+
+<style>
+.milk {
+    max-width: 250px;
+    position: absolute;
+    left: 10%; 
+    top:60%;
+    animation: float2 3s ease-in-out infinite;
+}
+</style>
